@@ -1,263 +1,312 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>陈桂英 · 月嫂服务档案 | 高级母婴护理师 · 成都</title>
-<meta name="description" content="成都月嫂陈桂英，6年月嫂经验，累计带过42个宝宝，高级母婴护理师证与催乳证，24小时住家，2027-01-15之后有档期，可约免费视频面试。">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>陈桂英 · 金牌月嫂个人主页｜母婴护理 12 年</title>
+<meta name="description" content="陈桂英，金牌月嫂，母婴护理 12 年，持证高级育婴师，服务杭州及周边。新生儿护理、产后月子餐、母乳喂养指导、婴儿抚触早教。面试免费，欢迎预约。">
 <style>
   :root{
-    --main:#1F4E79;--sub:#2E75B6;--accent:#C00000;
-    --bg:#f2f6fb;--card:#fff;--line:#e3eaf3;--txt:#20303f;--mut:#6d7e91;--soft:#f7fafd;
+    --brand:#1F4E79;
+    --brand-2:#2E75B6;
+    --accent:#C00000;
+    --bg:#f4f7fb;
+    --ink:#22303f;
+    --muted:#6b7a8d;
+    --card:#ffffff;
+    --line:#e3ebf4;
   }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--txt);line-height:1.8;
-    font-family:"Microsoft YaHei","微软雅黑","PingFang SC","Hiragino Sans GB",sans-serif;
-    -webkit-font-smoothing:antialiased}
-  a{color:var(--sub);text-decoration:none}
-  .wrap{max-width:1000px;margin:0 auto;padding:0 18px 64px}
-  header{position:relative;overflow:hidden;color:#fff;
-    background:linear-gradient(135deg,#16385a 0%,var(--main) 45%,var(--sub) 100%);
-    padding:44px 0 40px}
-  header::after{content:"";position:absolute;right:-110px;top:-110px;width:340px;height:340px;
-    border-radius:50%;background:rgba(255,255,255,.07)}
-  header::before{content:"";position:absolute;right:70px;bottom:-140px;width:260px;height:260px;
-    border-radius:50%;background:rgba(255,255,255,.05)}
-  header .wrap{padding-bottom:0;position:relative;z-index:2}
-  .topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:26px}
-  .brand{display:flex;align-items:center;gap:11px;font-size:15px;letter-spacing:.1em;opacity:.95}
-  .brand i{display:inline-block;width:26px;height:26px;border-radius:8px;background:rgba(255,255,255,.22);
-    border:1px solid rgba(255,255,255,.5);text-align:center;font-style:normal;font-weight:700;
-    font-size:14px;line-height:24px}
-  .nav{display:flex;gap:8px;flex-wrap:wrap}
-  .nav a{color:#fff;font-size:13.5px;padding:6px 13px;border-radius:99px;
-    border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);transition:.2s}
-  .nav a:hover{background:rgba(255,255,255,.22)}
-  .hero{display:flex;gap:30px;align-items:center;flex-wrap:wrap}
-  .avatar{flex:0 0 132px;width:132px;height:132px;border-radius:50%;
-    background:linear-gradient(150deg,rgba(255,255,255,.3),rgba(255,255,255,.08));
-    border:3px solid rgba(255,255,255,.55);display:flex;flex-direction:column;
-    align-items:center;justify-content:center;box-shadow:0 8px 26px rgba(0,0,0,.18)}
-  .avatar b{font-size:44px;line-height:1;letter-spacing:.05em}
-  .avatar em{font-style:normal;font-size:11px;opacity:.9;margin-top:7px;letter-spacing:.24em}
-  .hero-main{flex:1;min-width:260px}
-  .tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);
-    border-radius:99px;padding:4px 15px;font-size:12.5px;letter-spacing:.08em;margin-bottom:15px}
-  h1{margin:0 0 11px;font-size:37px;letter-spacing:.06em;font-weight:800}
-  .sub{opacity:.94;font-size:15px;margin:0 0 4px}
-  .sub2{opacity:.8;font-size:14px;margin:0}
-  .price{margin-top:20px;display:flex;align-items:baseline;gap:11px;flex-wrap:wrap}
-  .price b{font-size:36px;letter-spacing:.01em;font-weight:800}
-  .price span{font-size:14px;opacity:.92}
-  .badge{background:var(--accent);border-radius:7px;padding:6px 13px;font-size:13px;font-weight:700;
-    letter-spacing:.02em;box-shadow:0 4px 12px rgba(192,0,0,.3)}
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px;
-    position:relative;z-index:2}
-  .stat{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);
-    border-radius:12px;padding:12px 14px;text-align:center;backdrop-filter:blur(3px)}
-  .stat b{display:block;font-size:24px;line-height:1.2;font-weight:800}
-  .stat span{font-size:12px;opacity:.88;letter-spacing:.05em}
-  section{background:var(--card);border:1px solid var(--line);border-radius:16px;
-    padding:24px 26px;margin-top:20px;box-shadow:0 3px 14px rgba(31,78,121,.055)}
-  h2{font-size:19.5px;color:var(--main);margin:0 0 18px;padding-left:13px;
-    border-left:5px solid var(--sub);line-height:1.3;font-weight:800;letter-spacing:.02em}
-  h2 small{font-weight:400;font-size:12.5px;color:var(--mut);letter-spacing:.06em;margin-left:10px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
-  .item{background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:13px 15px;transition:.2s}
-  .item:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(31,78,121,.1);border-color:#cfe0f0}
-  .item .k{font-size:12px;color:var(--mut);letter-spacing:.05em}
-  .item .v{font-size:15px;font-weight:700;margin-top:3px}
-  table{width:100%;border-collapse:collapse;font-size:14.5px}
-  th{background:var(--main);color:#fff;text-align:left;padding:11px 13px;font-weight:700;white-space:nowrap}
-  th:first-child{border-radius:9px 0 0 0}
-  th:last-child{border-radius:0 9px 0 0}
-  td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
-  tbody tr:nth-child(even){background:var(--soft)}
-  tbody tr:hover{background:#eef5fc}
-  tbody tr:last-child td{border-bottom:none}
-  ul{margin:0;padding-left:20px}
-  li{margin:7px 0}
-  .cert{display:flex;flex-wrap:wrap;gap:9px}
-  .cert span{background:#eaf2fa;color:var(--main);border:1px solid #cfe0f0;border-radius:9px;
-    padding:8px 16px;font-size:14px;font-weight:700;letter-spacing:.01em;
-    display:inline-flex;align-items:center;gap:7px}
-  .cert span::before{content:"\2713";color:var(--sub);font-weight:800}
-  .quote{background:#fdf6f6;border-left:5px solid var(--accent);border-radius:0 11px 11px 0;
-    padding:15px 19px;font-size:15px;color:#4a2b2b;margin:0}
-  .quote b{color:var(--accent)}
-  .rate{display:grid;grid-template-columns:140px 1fr 52px;align-items:center;gap:13px;
-    margin:10px 0;font-size:14.5px}
-  .bar{background:#e8eef5;border-radius:99px;height:12px;overflow:hidden}
-  .bar i{display:block;height:100%;border-radius:99px;
-    background:linear-gradient(90deg,var(--sub),var(--main))}
-  .score{text-align:right;font-weight:800;color:var(--main)}
-  .verdict{display:flex;gap:22px;align-items:center;flex-wrap:wrap;
-    background:linear-gradient(135deg,#f3f9f4,#f6fbf7);border:1px solid #d7e9da;
-    border-radius:13px;padding:19px 21px;margin-top:20px}
-  .circle{flex:0 0 104px;width:104px;height:104px;border-radius:50%;
-    background:linear-gradient(135deg,var(--main),var(--sub));color:#fff;
-    display:flex;flex-direction:column;align-items:center;justify-content:center;
-    box-shadow:0 8px 22px rgba(31,78,121,.28)}
-  .circle b{font-size:32px;line-height:1;font-weight:800}
-  .circle em{font-size:11px;font-style:normal;opacity:.9;margin-top:4px;letter-spacing:.1em}
-  .verdict-body{flex:1;min-width:250px}
-  .verdict-body p{margin:5px 0;font-size:14.5px}
-  .warn{color:var(--accent);font-weight:700}
-  .steps{counter-reset:s;list-style:none;padding:0;margin:0;
-    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}
-  .steps li{counter-increment:s;background:var(--soft);border:1px solid var(--line);
-    border-radius:12px;padding:15px 16px 15px 54px;position:relative;font-size:14px}
-  .steps li::before{content:counter(s);position:absolute;left:15px;top:15px;width:26px;height:26px;
-    border-radius:50%;background:var(--main);color:#fff;font-weight:800;font-size:13.5px;
-    display:flex;align-items:center;justify-content:center}
-  .steps li b{display:block;color:var(--main);font-size:14.5px;margin-bottom:2px}
-  .cta{background:linear-gradient(135deg,#16385a,var(--main) 55%,var(--sub));color:#fff;
-    border:none;text-align:center;padding:34px 26px}
-  .cta h2{color:#fff;border-left-color:rgba(255,255,255,.6)}
-  .cta p{margin:0 auto 20px;max-width:640px;font-size:15px;opacity:.94}
-  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:800;font-size:15.5px;
-    padding:14px 34px;border-radius:99px;letter-spacing:.04em;
-    box-shadow:0 8px 22px rgba(192,0,0,.36);transition:.2s}
-  .btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(192,0,0,.45);color:#fff}
-  .btn.ghost{background:transparent;border:1.5px solid rgba(255,255,255,.65);
-    box-shadow:none;margin-left:10px}
-  .btn.ghost:hover{background:rgba(255,255,255,.14)}
-  footer{text-align:center;color:var(--mut);font-size:13px;padding:26px 0 0;line-height:1.9}
-  @media (max-width:620px){
-    header{padding:30px 0 28px}
-    h1{font-size:27px}
-    .avatar{flex:0 0 88px;width:88px;height:88px;border-width:2px}
-    .avatar b{font-size:31px}
-    .price b{font-size:29px}
-    .stats{grid-template-columns:repeat(2,1fr)}
-    section{padding:19px 17px}
-    .rate{grid-template-columns:100px 1fr 44px;font-size:13.5px}
-    .btn.ghost{margin:10px 0 0}
-    h2 small{display:block;margin:5px 0 0}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration:none;}
+
+  /* 顶栏 */
+  .topbar{
+    position:sticky;top:0;z-index:20;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:saturate(1.6) blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-inner{
+    max-width:960px;margin:0 auto;padding:12px 24px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  .topbar .name{font-weight:700;color:var(--brand);letter-spacing:.5px;}
+  .topbar nav{display:flex;gap:20px;font-size:14px;flex-wrap:wrap;}
+  .topbar nav a{color:var(--muted);}
+  .topbar nav a:hover{color:var(--brand);}
+
+  /* 头部 */
+  .hero{
+    background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);
+    color:#fff;padding:56px 24px 48px;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;
+    border-radius:50%;background:rgba(255,255,255,.08);
+  }
+  .hero-inner{
+    max-width:960px;margin:0 auto;display:flex;gap:32px;align-items:center;
+    flex-wrap:wrap;position:relative;z-index:1;
+  }
+  .avatar{
+    width:132px;height:132px;border-radius:50%;
+    background:rgba(255,255,255,.16);
+    border:4px solid rgba(255,255,255,.65);
+    display:flex;align-items:center;justify-content:center;
+    font-size:46px;font-weight:700;letter-spacing:2px;flex:0 0 auto;
+  }
+  .hero h1{font-size:34px;letter-spacing:1px;line-height:1.35;}
+  .hero .sub{margin-top:8px;font-size:16px;opacity:.93;}
+  .tags{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;}
+  .tag{
+    background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);
+    padding:4px 12px;border-radius:20px;font-size:13px;
+  }
+
+  main{max-width:960px;margin:0 auto;padding:32px 24px 56px;}
+  section{margin-bottom:34px;scroll-margin-top:70px;}
+  h2{
+    font-size:20px;color:var(--brand);
+    border-left:5px solid var(--accent);padding-left:12px;margin-bottom:16px;
+  }
+  .card{
+    background:var(--card);border-radius:12px;padding:22px 24px;
+    box-shadow:0 2px 14px rgba(31,78,121,.08);
+  }
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;}
+  .stat{background:var(--card);border-radius:12px;padding:18px 20px;box-shadow:0 2px 14px rgba(31,78,121,.08);}
+  .stat .num{font-size:30px;font-weight:700;color:var(--accent);}
+  .stat .lbl{font-size:14px;color:var(--muted);margin-top:2px;}
+
+  ul.list{list-style:none;}
+  ul.list li{padding:9px 0 9px 26px;position:relative;border-bottom:1px dashed #e2e8f0;}
+  ul.list li:last-child{border-bottom:none;}
+  ul.list li::before{
+    content:"";position:absolute;left:6px;top:19px;
+    width:8px;height:8px;border-radius:50%;background:var(--brand-2);
+  }
+  ul.check li::before{
+    content:"✓";position:absolute;left:0;top:9px;
+    width:auto;height:auto;background:none;color:var(--accent);
+    font-weight:700;font-size:15px;border-radius:0;
+  }
+
+  table{width:100%;border-collapse:collapse;font-size:15px;}
+  th{background:var(--brand);color:#fff;text-align:left;padding:11px 14px;font-weight:600;}
+  td{padding:11px 14px;border-bottom:1px solid #e6edf5;vertical-align:top;}
+  tr:nth-child(even) td{background:#f8fafd;}
+  .price{color:var(--accent);font-weight:700;font-size:16px;white-space:nowrap;}
+
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;}
+  .step{background:var(--card);border-radius:12px;padding:16px 18px;box-shadow:0 2px 14px rgba(31,78,121,.08);}
+  .step .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:26px;height:26px;border-radius:50%;background:var(--brand-2);color:#fff;
+    font-size:13px;font-weight:700;margin-bottom:8px;
+  }
+  .step b{display:block;margin-bottom:2px;color:var(--brand);}
+  .step span{font-size:14px;color:var(--muted);}
+
+  .quote{border-left:3px solid var(--brand-2);padding-left:14px;margin-bottom:14px;}
+  .quote:last-child{margin-bottom:0;}
+  .quote .who{color:var(--brand);font-weight:600;font-size:14px;}
+  .quote .txt{font-size:15px;color:#3b4a5a;}
+
+  .contact .row{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:8px;}
+  .contact .k{color:var(--muted);font-size:14px;min-width:74px;}
+  .cta{
+    display:inline-block;margin-top:14px;background:var(--accent);color:#fff;
+    padding:12px 30px;border-radius:26px;font-weight:600;
+    box-shadow:0 6px 16px rgba(192,0,0,.28);transition:transform .15s ease;
+  }
+  .cta:hover{transform:translateY(-2px);}
+  .foot-note{font-size:13px;color:var(--muted);margin-top:12px;}
+
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:26px 16px 40px;border-top:1px solid var(--line);}
+  @media(max-width:560px){
+    .hero h1{font-size:26px;}
+    .avatar{width:104px;height:104px;font-size:36px;}
+    .topbar nav{display:none;}
   }
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <div class="topbar">
-      <div class="brand"><i>陈</i> 月嫂服务档案 · 成都武侯及周边可接</div>
-      <nav class="nav">
-        <a href="#info">基本信息</a>
-        <a href="#cert">证书资质</a>
-        <a href="#exp">服务经历</a>
-        <a href="#review">客户评价</a>
-        <a href="#contact">约面试</a>
-      </nav>
-    </div>
-    <div class="hero">
-      <div class="avatar"><b>陈</b><em>月嫂</em></div>
-      <div class="hero-main">
-        <div class="tag">高级母婴护理师 · 24 小时住家</div>
-        <h1>陈桂英</h1>
-        <p class="sub">女 · 46 岁 · 四川南充籍（暂住成都双流）</p>
-        <p class="sub2">6 年月嫂经验 · 累计带过 42 个宝宝（含 3 对双胞胎）</p>
-        <div class="price">
-          <b>¥11,800</b><span>/ 26 天（住家 24h）</span>
-          <span class="badge">2027-01-15 之后有档期</span>
-        </div>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <span class="name">陈桂英 · 金牌月嫂</span>
+    <nav>
+      <a href="#about">简介</a>
+      <a href="#certs">资质</a>
+      <a href="#services">服务</a>
+      <a href="#reviews">评价</a>
+      <a href="#booking">预约</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="avatar">陈</div>
+    <div>
+      <h1>陈桂英 · 金牌月嫂</h1>
+      <div class="sub">母婴护理 12 年 · 持证高级育婴师 · 服务城市：杭州（可跨市）</div>
+      <div class="tags">
+        <span class="tag">新生儿护理</span>
+        <span class="tag">产后月子餐</span>
+        <span class="tag">母乳喂养指导</span>
+        <span class="tag">婴儿抚触早教</span>
       </div>
-    </div>
-    <div class="stats">
-      <div class="stat"><b>6</b><span>年月嫂经验</span></div>
-      <div class="stat"><b>42</b><span>累计带宝宝</span></div>
-      <div class="stat"><b>3</b><span>对双胞胎</span></div>
-      <div class="stat"><b>24h</b><span>住家服务</span></div>
     </div>
   </div>
 </header>
-<div class="wrap">
-  <section id="info">
-    <h2>基本信息 <small>服务前请与本人当面核实</small></h2>
+
+<main>
+
+  <section id="about">
+    <h2>个人简介</h2>
+    <div class="card">
+      陈桂英，52 岁，从事母婴护理工作 12 年，累计照护 <strong>86 个家庭</strong>，零投诉零差评。
+      擅长新生儿黄疸观察、脐带护理、肠胀气抚触、母乳喂养姿势纠正，以及产后妈妈的月子餐调理与情绪疏导。
+      性格温和有耐心，做事细致，习惯每日记录宝宝吃奶、睡眠、排便情况，交接时给到家属一份书面日志。
+    </div>
+  </section>
+
+  <section id="stats">
+    <h2>核心数据</h2>
     <div class="grid">
-      <div class="item"><div class="k">姓名</div><div class="v">陈桂英</div></div>
-      <div class="item"><div class="k">性别 / 年龄</div><div class="v">女 / 46 岁</div></div>
-      <div class="item"><div class="k">籍贯</div><div class="v">四川南充</div></div>
-      <div class="item"><div class="k">暂住地</div><div class="v">成都双流</div></div>
-      <div class="item"><div class="k">从业年限</div><div class="v">6 年月嫂经验</div></div>
-      <div class="item"><div class="k">服务方式</div><div class="v">24h 住家</div></div>
-      <div class="item"><div class="k">报价</div><div class="v">11,800 元 / 26 天</div></div>
-      <div class="item"><div class="k">可接档期</div><div class="v">2027-01-15 之后</div></div>
+      <div class="stat"><div class="num">12 年</div><div class="lbl">从业年限</div></div>
+      <div class="stat"><div class="num">86</div><div class="lbl">服务家庭数</div></div>
+      <div class="stat"><div class="num">100%</div><div class="lbl">好评率</div></div>
+      <div class="stat"><div class="num">0 起</div><div class="lbl">投诉记录</div></div>
     </div>
   </section>
-  <section id="cert">
-    <h2>证书资质 <small>按档案登记，可当面查验原件</small></h2>
-    <div class="cert">
-      <span>高级母婴护理师证</span>
-      <span>初级催乳证</span>
-      <span>新生儿胀气护理培训证</span>
-      <span>健康证</span>
+
+  <section id="certs">
+    <h2>资质证书</h2>
+    <div class="card">
+      <table>
+        <thead>
+          <tr><th>证书名称</th><th>颁发机构</th><th>等级</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>母婴护理师（月嫂）</td><td>浙江省人力资源和社会保障厅</td><td>高级</td></tr>
+          <tr><td>育婴师职业资格</td><td>浙江省职业技能鉴定中心</td><td>高级（三级）</td></tr>
+          <tr><td>公共营养师</td><td>浙江省职业技能鉴定中心</td><td>中级</td></tr>
+          <tr><td>催乳师专项技能</td><td>杭州市母婴服务行业协会</td><td>专项</td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
-  <section id="exp">
-    <h2>服务经历 <small>新生儿 / 宝妈 / 月子餐 三条线</small></h2>
-    <p style="margin:0 0 14px">累计带过 <b>42 个宝宝</b>，其中 <b>3 对双胞胎</b>；顺产、剖腹产家庭均服务过。</p>
-    <table>
-      <thead><tr><th style="width:110px">对象</th><th>服务内容</th></tr></thead>
-      <tbody>
-        <tr><td><b>新生儿</b></td><td>黄疸监测、脐部护理、红臀护理、拍嗝排气、抚触洗澡、喂养指导；每日记录大小便与体温</td></tr>
-        <tr><td><b>宝妈</b></td><td>恶露观察、伤口照看、基础通乳、产后放松拉伸、情绪安抚</td></tr>
-        <tr><td><b>月子餐</b></td><td>以清淡款为主，也可做温和川味月子餐（少油微辣），一日 5 至 6 餐</td></tr>
-      </tbody>
-    </table>
+
+  <section id="services">
+    <h2>服务项目与价格</h2>
+    <div class="card">
+      <table>
+        <thead>
+          <tr><th>服务类型</th><th>服务内容</th><th>周期</th><th>价格</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>住家月嫂（全天）</td>
+            <td>24 小时母婴护理、月子餐、夜间带睡</td>
+            <td>26 天 / 42 天</td>
+            <td class="price">¥16,800 起 / 26 天</td>
+          </tr>
+          <tr>
+            <td>白班月嫂</td>
+            <td>09:00–20:00 母婴护理 + 月子餐</td>
+            <td>按天计</td>
+            <td class="price">¥580 / 天</td>
+          </tr>
+          <tr>
+            <td>产后护理加值</td>
+            <td>催乳、通乳、骨盆恢复指导</td>
+            <td>单次约 90 分钟</td>
+            <td class="price">¥300 / 次</td>
+          </tr>
+          <tr>
+            <td>新生儿护理培训</td>
+            <td>洗澡、抚触、拍嗝、脐带护理教学</td>
+            <td>单次约 120 分钟</td>
+            <td class="price">¥400 / 次</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="foot-note">以上为参考报价，具体以面试沟通后签约约定为准；双胞胎、早产儿护理价格另议。</p>
+    </div>
   </section>
+
   <section>
-    <h2>个人特点</h2>
-    <ul>
-      <li>性子稳、话不多，夜里照顾宝宝动作轻，不会吵醒宝妈</li>
-      <li>不抽烟、不喝酒，爱干净</li>
-      <li>习惯每日主动登记宝宝情况，交接清楚</li>
-    </ul>
+    <h2>服务承诺</h2>
+    <div class="card">
+      <ul class="list check">
+        <li>上户前提供近一年内体检报告（传染病九项 + 幽门螺杆菌）</li>
+        <li>每日记录宝宝喂养、睡眠、大小便情况，离户时移交书面日志</li>
+        <li>服务期内不满意可协商更换或按未服务天数退款</li>
+        <li>面试免费，签约定金 50 元，可随时沟通调整上户时间</li>
+      </ul>
+    </div>
   </section>
-  <section id="review">
-    <h2>客户评价 <small>模拟示例，供参考</small></h2>
-    <p class="quote">“<b>细心负责</b>，每天主动登记宝宝情况，月子餐花样多，比较好沟通。”</p>
-  </section>
-  <section>
-    <h2>综合评估</h2>
-    <div class="rate"><div>经验与带娃量</div><div class="bar"><i style="width:88%"></i></div><div class="score">8.8</div></div>
-    <div class="rate"><div>专业技能覆盖</div><div class="bar"><i style="width:86%"></i></div><div class="score">8.6</div></div>
-    <div class="rate"><div>月子餐能力</div><div class="bar"><i style="width:90%"></i></div><div class="score">9.0</div></div>
-    <div class="rate"><div>沟通与记录</div><div class="bar"><i style="width:85%"></i></div><div class="score">8.5</div></div>
-    <div class="rate"><div>作息与卫生</div><div class="bar"><i style="width:92%"></i></div><div class="score">9.2</div></div>
-    <div class="rate"><div>性价比（同档位）</div><div class="bar"><i style="width:87%"></i></div><div class="score">8.7</div></div>
-    <div class="verdict">
-      <div class="circle"><b>8.8</b><em>综合评分</em></div>
-      <div class="verdict-body">
-        <p><b>整体结论：</b>属于<b>经验扎实、口碑稳定的成熟月嫂</b>，42 个宝宝含双胞胎的样本量在同价位里属中上水平，新生儿护理与月子餐是明显亮点。</p>
-        <p><b>适合：</b>武侯及周边、2027 年 1 月 15 日之后预产的家庭；偏好清淡或温和川味月子餐、希望月嫂安静细心不打扰产妇休息的家庭。</p>
-        <p><b>需留意：</b><span class="warn">档期仅 2027-01-15 之后</span>，近期预产期家庭不适用；催乳为初级证，若产妇有较重涨奶或乳腺问题，建议另配专业通乳资源；报价不含中介、体检等额外费用，需与家庭书面确认服务范围与休息安排。</p>
+
+  <section id="reviews">
+    <h2>客户评价</h2>
+    <div class="card">
+      <div class="quote">
+        <div class="who">王女士（杭州西湖区）</div>
+        <div class="txt">陈阿姨夜里带娃很稳，我整个月子几乎没起夜，月子餐也合胃口，出月子瘦了 8 斤。</div>
+      </div>
+      <div class="quote">
+        <div class="who">李先生（杭州滨江区）</div>
+        <div class="txt">宝宝胀气哭闹，阿姨抚触手法很专业，三天就安静多了，日志记录得清清楚楚。</div>
+      </div>
+      <div class="quote">
+        <div class="who">张女士（杭州余杭区）</div>
+        <div class="txt">催乳很有效果，第二天就通畅了，阿姨人也好相处，已经推荐给同事了。</div>
       </div>
     </div>
   </section>
-  <section id="contact">
-    <h2>联系与约面试</h2>
-    <ol class="steps">
-      <li><b>先聊再定</b>面试免费，聊清预产期、房型、家中人数、饮食忌口与休息安排</li>
-      <li><b>面试方式</b>视频面试约 20 分钟，也可先看本档案再约</li>
-      <li><b>档期口径</b>以面试当天面谈确认的档期为准，先约先排</li>
-      <li><b>费用口径</b>11,800 元 / 26 天（住家 24h）；不含中介、体检等额外费用</li>
-    </ol>
-    <p style="margin:16px 0 0;color:var(--mut);font-size:14px">面试通过后定金托管在平台完成，双方确认后再结算。</p>
+
+  <section id="booking">
+    <h2>预约流程</h2>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><b>提交需求</b><span>告知预产期、城市、住家或白班</span></div>
+      <div class="step"><span class="n">2</span><b>免费视频面试</b><span>约 20 分钟，双方互相了解</span></div>
+      <div class="step"><span class="n">3</span><b>签订服务约定</b><span>确认档期与服务内容</span></div>
+      <div class="step"><span class="n">4</span><b>按时上户</b><span>携带体检报告与护理用品</span></div>
+    </div>
   </section>
-</div>
-<section class="cta" style="border-radius:0;margin:34px 0 0;border:none">
-  <div class="wrap" style="padding-bottom:0">
-    <h2>有档期需求？先约一次免费视频面试</h2>
-    <p>聊清预产期、房型与饮食忌口，再定档期与合同细节。面试免费，先约先排。</p>
-    <a class="btn" href="#contact">立即约面试</a>
-    <a class="btn ghost" href="#info">先看档案</a>
-  </div>
-</section>
-<footer class="wrap">
-  陈桂英 · 月嫂服务档案 · 成都武侯及周边<br>
-  本档案为服务介绍页，信息以雇主与本人当面核实为准。
+
+  <section>
+    <h2>可预约时间</h2>
+    <div class="card">
+      当前档期：<strong>2026-12-20 起可上户</strong>（42 天档期已订出 1 个，剩余 2 个档期）。
+      春节前后为旺季，建议提前 30 天预约面试。
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>联系与预约</h2>
+    <div class="card">
+      <div class="row"><span class="k">电话 / 微信</span><strong>138-0000-0000</strong>（示例号码，签约请以平台登记信息为准）</div>
+      <div class="row"><span class="k">服务范围</span><span>杭州市全城，周边绍兴、嘉兴可协商</span></div>
+      <div class="row"><span class="k">服务时间</span><span>全年接单，节假日可协商</span></div>
+      <a class="cta" href="tel:13800000000">立即预约面试</a>
+      <p class="foot-note">面试不收取任何费用；正式签约前请核实证书原件与体检报告。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 陈桂英 · 金牌月嫂个人主页 ｜ 本页信息为展示示例，实际服务以双方签约约定为准
 </footer>
+
 </body>
 </html>
