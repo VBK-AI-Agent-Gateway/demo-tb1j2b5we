@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>王秀兰 · 月嫂服务档案</title>
+<style>
+  :root{
+    --ink:#1f2a37; --sub:#5b6b7c; --line:#e6ebf1;
+    --brand:#c8543c; --brand2:#e0805f; --brand-soft:#fdf3ef;
+    --bg:#f6f4f1; --card:#ffffff; --ok:#2f7d5c; --ok-soft:#eef7f2;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:28px 18px 60px;}
+  header{
+    background:linear-gradient(135deg,#c8543c 0%,#e0805f 55%,#efb08c 100%);
+    color:#fff;border-radius:20px;padding:32px 28px;position:relative;overflow:hidden;
+    box-shadow:0 10px 30px rgba(200,84,60,.22);
+  }
+  header::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.12);}
+  header::before{content:"";position:absolute;right:60px;bottom:-90px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.08);}
+  .head-top{display:flex;align-items:flex-start;gap:20px;position:relative;z-index:1;}
+  .avatar{flex:0 0 84px;width:84px;height:84px;border-radius:24px;background:rgba(255,255,255,.22);border:2px solid rgba(255,255,255,.55);display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:700;}
+  h1{font-size:28px;letter-spacing:2px;margin-bottom:6px;font-weight:700;}
+  .head-sub{font-size:14px;opacity:.92;}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;position:relative;z-index:1;}
+  .badge{font-size:12.5px;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.4);}
+  .badge.hl{background:#fff;color:var(--brand);font-weight:700;border-color:#fff;}
+  section{background:var(--card);border-radius:16px;padding:22px 24px;margin-top:18px;box-shadow:0 2px 10px rgba(31,42,55,.05);border:1px solid var(--line);}
+  h2{font-size:16px;letter-spacing:1px;display:flex;align-items:center;gap:9px;margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid var(--brand-soft);}
+  h2 .bar{width:5px;height:18px;border-radius:3px;background:linear-gradient(180deg,var(--brand),var(--brand2));}
+  h2 small{font-weight:400;font-size:12px;color:var(--sub);letter-spacing:0;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;}
+  .item{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:11px 14px;}
+  .item .k{font-size:12px;color:var(--sub);margin-bottom:3px;}
+  .item .v{font-size:14.5px;font-weight:600;}
+  .item .v .u{font-weight:400;color:var(--sub);font-size:12.5px;}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;}
+  .tag{font-size:13px;padding:6px 13px;border-radius:8px;background:var(--brand-soft);color:#a8432e;border:1px solid #f5dcd3;}
+  .tag.g{background:var(--ok-soft);color:var(--ok);border-color:#d6ece1;}
+  ul.doc{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;}
+  ul.doc li{display:flex;align-items:center;gap:9px;font-size:14px;padding:9px 13px;background:#fafbfc;border-radius:9px;border:1px solid var(--line);}
+  ul.doc li::before{content:"✓";flex:0 0 18px;height:18px;border-radius:50%;background:var(--ok);color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center;font-weight:700;}
+  .traits{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;}
+  .trait{text-align:center;padding:16px 10px;border-radius:12px;background:#fafbfc;border:1px solid var(--line);}
+  .trait .ico{font-size:24px;margin-bottom:6px;}
+  .trait .t{font-size:14px;font-weight:600;}
+  .trait .d{font-size:12px;color:var(--sub);margin-top:3px;}
+  .sched{position:relative;padding-left:22px;}
+  .sched::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line);}
+  .slot{position:relative;margin-bottom:14px;}
+  .slot:last-child{margin-bottom:0;}
+  .slot::before{content:"";position:absolute;left:-22px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand2);}
+  .slot.open::before{background:var(--ok);border-color:var(--ok);}
+  .slot .m{font-size:13px;font-weight:700;letter-spacing:.5px;}
+  .slot .s{font-size:12.5px;color:var(--sub);}
+  .price-box{display:flex;flex-wrap:wrap;gap:14px;align-items:stretch;}
+  .price{flex:1 1 220px;border-radius:14px;padding:18px 20px;color:#fff;background:linear-gradient(135deg,#c8543c,#e0805f);}
+  .price .l{font-size:12.5px;opacity:.9;}
+  .price .n{font-size:30px;font-weight:700;margin:4px 0 2px;}
+  .price .n span{font-size:15px;font-weight:400;}
+  .price .note{font-size:12px;opacity:.9;}
+  .opt{flex:1 1 200px;border-radius:14px;padding:18px 20px;background:#fafbfc;border:1px solid var(--line);}
+  .opt .l{font-size:12.5px;color:var(--sub);}
+  .opt .n{font-size:22px;font-weight:700;margin:4px 0 2px;}
+  .opt .note{font-size:12px;color:var(--sub);}
+  .contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;}
+  .cbox{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:12px;background:#fafbfc;border:1px solid var(--line);}
+  .cbox .ico{font-size:20px;}
+  .cbox .l{font-size:11.5px;color:var(--sub);}
+  .cbox .v{font-size:14.5px;font-weight:700;}
+  .notice{margin-top:18px;padding:14px 18px;border-radius:12px;font-size:12.8px;line-height:1.8;background:#fffaf0;border:1px dashed #eccfa0;color:#8a6a2a;}
+  .notice b{color:#a8730f;}
+  footer{text-align:center;font-size:12px;color:#9aa7b4;margin-top:26px;line-height:2;}
+  @media(max-width:520px){
+    header{padding:24px 20px;border-radius:16px;}
+    .avatar{flex:0 0 64px;width:64px;height:64px;font-size:26px;border-radius:18px;}
+    h1{font-size:23px;}
+    section{padding:18px 16px;}
+    .price .n{font-size:26px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="head-top">
+      <div class="avatar">王</div>
+      <div>
+        <h1>王秀兰</h1>
+        <div class="head-sub">住家月嫂 · 母婴护理师 · 8年从业经验</div>
+        <div class="head-sub" style="margin-top:4px;font-size:13px;">山东临沂籍 · 普通话（略带山东口音）</div>
+      </div>
+    </div>
+    <div class="badges">
+      <span class="badge hl">2026.12–2027.02 可预约</span>
+      <span class="badge">26天 / 42天 住家</span>
+      <span class="badge">12800元 / 26天</span>
+      <span class="badge">服务 60+ 户</span>
+    </div>
+  </header>
+
+  <section>
+    <h2><span class="bar"></span>基本档案 <small>Basic Profile</small></h2>
+    <div class="grid">
+      <div class="item"><div class="k">姓名</div><div class="v">王秀兰</div></div>
+      <div class="item"><div class="k">年龄</div><div class="v">48 <span class="u">岁</span></div></div>
+      <div class="item"><div class="k">籍贯</div><div class="v">山东临沂</div></div>
+      <div class="item"><div class="k">从业年限</div><div class="v">8 <span class="u">年</span></div></div>
+      <div class="item"><div class="k">服务家庭</div><div class="v">60<span class="u">+ 户</span></div></div>
+      <div class="item"><div class="k">服务方式</div><div class="v">26天 / 42天 住家</div></div>
+      <div class="item"><div class="k">语言</div><div class="v">普通话 <span class="u">略带山东口音</span></div></div>
+      <div class="item"><div class="k">身体健康</div><div class="v" style="color:#2f7d5c;">良好 · 无不良嗜好</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="bar"></span>持有证书 <small>Certificates</small></h2>
+    <ul class="doc">
+      <li>母婴护理师证</li>
+      <li>育婴师证</li>
+      <li>催乳师证</li>
+      <li>健康证</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="bar"></span>擅长技能 <small>Skills</small></h2>
+    <div class="tags">
+      <span class="tag">新生儿日常护理</span>
+      <span class="tag">黄疸观察</span>
+      <span class="tag">脐部护理</span>
+      <span class="tag">拍嗝哄睡</span>
+      <span class="tag">夜间带睡</span>
+      <span class="tag">母乳喂养指导</span>
+      <span class="tag">奶粉喂养</span>
+      <span class="tag">产妇伤口护理</span>
+      <span class="tag">月子餐搭配</span>
+      <span class="tag">产后情绪疏导</span>
+      <span class="tag g">小儿推拿</span>
+      <span class="tag g">催乳 / 通乳</span>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="bar"></span>性格与厨艺 <small>Personality &amp; Cooking</small></h2>
+    <div class="traits">
+      <div class="trait"><div class="ico">😊</div><div class="t">温和耐心</div><div class="d">待宝宝和产妇有耐性</div></div>
+      <div class="trait"><div class="ico">🧹</div><div class="t">勤快干净</div><div class="d">讲究卫生、爱整洁</div></div>
+      <div class="trait"><div class="ico">🤫</div><div class="t">话不多</div><div class="d">不唠叨、分寸感好</div></div>
+      <div class="trait"><div class="ico">📋</div><div class="t">做事有条理</div><div class="d">日程安排清晰</div></div>
+    </div>
+    <div class="tags" style="margin-top:14px;">
+      <span class="tag">北方家常菜</span>
+      <span class="tag">月子餐</span>
+      <span class="tag">煲汤</span>
+      <span class="tag">面食</span>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="bar"></span>可服务档期 <small>2026.12 – 2027.02</small></h2>
+    <div class="sched">
+      <div class="slot open"><div class="m">2026年12月</div><div class="s">可预约 · 26天 / 42天住家</div></div>
+      <div class="slot open"><div class="m">2027年1月</div><div class="s">可预约 · 含春节档期需提前沟通</div></div>
+      <div class="slot open"><div class="m">2027年2月</div><div class="s">可预约 · 建议提前 1 个月锁定</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="bar"></span>参考价格 <small>Price</small></h2>
+    <div class="price-box">
+      <div class="price">
+        <div class="l">26 天住家月嫂</div>
+        <div class="n">12800<span> 元 / 26天</span></div>
+        <div class="note">可配合 42 天档期时长折算</div>
+      </div>
+      <div class="opt">
+        <div class="l">42 天住家月嫂</div>
+        <div class="n">按 26 天单价 × 天数折算</div>
+        <div class="note">具体金额可根据城市与档期协商</div>
+      </div>
+    </div>
+    <div class="notice">
+      <b>价格说明：</b>参考价格可根据服务城市、档期（如春节旺季）灵活调整，最终以双方面谈确认为准。
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="bar"></span>联系方式 <small>Contact</small></h2>
+    <div class="contact">
+      <div class="cbox"><div class="ico">📞</div><div><div class="l">联系电话</div><div class="v">138-0000-0000</div></div></div>
+      <div class="cbox"><div class="ico">💬</div><div><div class="l">微信</div><div class="v">yuesao_demo</div></div></div>
+    </div>
+    <div class="notice">
+      <b>备注：</b>身体健康、无不良嗜好，可接受简单家务和辅助带娃；身份证等隐私信息面谈时再核验。
+    </div>
+    <div class="notice" style="background:#fff5f5;border-color:#f0c4c4;color:#8a3232;">
+      <b>声明：</b>本档案为<b>虚构示例</b>，姓名、籍贯、从业年限、证书、价格及联系方式（138-0000-0000 / 微信 yuesao_demo）均为演示用虚构设定，非真实个人信息。
+    </div>
+  </section>
+
+  <footer>
+    月嫂服务档案 · 王秀兰（虚构示例）<br>
+    本页面仅用于信息展示，不构成任何形式的用工或交易承诺。
+  </footer>
+</div>
+</body>
+</html>
